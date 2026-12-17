@@ -1,0 +1,20 @@
+{
+  "name": "dvc_webdav",
+  "package": "dvc-webdav",
+  "version": "1.0.0",
+  "title": "مكتبة dvc_webdav للغة APL",
+  "description": "مكتبة dvc_webdav للغة APL. كلمات عربية للغة APL تلف حزمة dvc_webdav.",
+  "entry": "dvc_webdav_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dvc-webdav"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dvc_webdav"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dvc_webdav"
+}
